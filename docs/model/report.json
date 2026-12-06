@@ -1,6 +1,6 @@
 {
- "trained_at": "2026-11-29",
- "n_films": 3244,
+ "trained_at": "2026-12-06",
+ "n_films": 3245,
  "alpha": 30,
  "noise_assumption": {
   "recall": 0.85,
@@ -9,78 +9,78 @@
  },
  "baseline_mae": 2.597,
  "cv_clean": {
-  "n": 3244,
-  "mae": 1.295,
-  "rmse": 1.7,
-  "within1": 0.666,
-  "within2": 0.871,
-  "under2": 0.158,
-  "bias": 0.006
+  "n": 3245,
+  "mae": 1.292,
+  "rmse": 1.695,
+  "within1": 0.674,
+  "within2": 0.869,
+  "under2": 0.16,
+  "bias": 0.003
  },
  "cv_noisy": {
-  "n": 3244,
-  "mae": 1.345,
-  "rmse": 1.763,
-  "within1": 0.652,
+  "n": 3245,
+  "mae": 1.343,
+  "rmse": 1.762,
+  "within1": 0.661,
   "within2": 0.855,
-  "under2": 0.174,
-  "bias": -0.038
+  "under2": 0.17,
+  "bias": -0.044
  },
  "cv_metadata_only": {
-  "n": 3244,
+  "n": 3245,
   "mae": 1.719,
   "rmse": 2.26,
-  "within1": 0.534,
-  "within2": 0.773,
+  "within1": 0.535,
+  "within2": 0.771,
   "under2": 0.213,
-  "bias": 0.008
+  "bias": 0.002
  },
  "temporal_2024_plus": {
-  "n": 170,
-  "mae": 1.421,
-  "rmse": 1.827,
-  "within1": 0.606,
-  "within2": 0.835,
-  "under2": 0.229,
-  "bias": -0.328,
+  "n": 171,
+  "mae": 1.382,
+  "rmse": 1.803,
+  "within1": 0.637,
+  "within2": 0.842,
+  "under2": 0.211,
+  "bias": -0.278,
   "bias_note": "biais négatif = sous-estimation des films récents"
  },
  "by_format": {
   "Court-métrage": {
-   "n": 423,
-   "mae": 1.363,
-   "rmse": 1.802,
-   "within1": 0.645,
-   "within2": 0.858,
-   "under2": 0.156,
-   "bias": 0.052
+   "n": 424,
+   "mae": 1.35,
+   "rmse": 1.816,
+   "within1": 0.658,
+   "within2": 0.875,
+   "under2": 0.137,
+   "bias": 0.064
   },
   "Documentaire": {
    "n": 120,
-   "mae": 1.615,
-   "rmse": 2.056,
-   "within1": 0.575,
-   "within2": 0.75,
+   "mae": 1.601,
+   "rmse": 2.062,
+   "within1": 0.625,
+   "within2": 0.767,
    "under2": 0.208,
-   "bias": -0.037
+   "bias": -0.165
   },
   "Long-métrage": {
    "n": 1861,
-   "mae": 1.357,
+   "mae": 1.355,
    "rmse": 1.756,
-   "within1": 0.649,
-   "within2": 0.851,
-   "under2": 0.185,
-   "bias": -0.082
+   "within1": 0.656,
+   "within2": 0.847,
+   "under2": 0.182,
+   "bias": -0.072
   },
   "Série": {
    "n": 840,
-   "mae": 1.269,
-   "rmse": 1.713,
-   "within1": 0.671,
-   "within2": 0.879,
-   "under2": 0.154,
-   "bias": 0.014
+   "mae": 1.277,
+   "rmse": 1.7,
+   "within1": 0.677,
+   "within2": 0.876,
+   "under2": 0.156,
+   "bias": -0.019
   }
  },
  "prudence": {
@@ -96,47 +96,47 @@
    },
    {
     "below": 10,
-    "margin": 1.0
+    "margin": 1.05
    },
    {
     "below": 12,
-    "margin": 1.65
+    "margin": 1.8
    },
    {
     "below": 14,
-    "margin": 1.15
+    "margin": 1.25
    },
    {
     "below": 99,
     "margin": 0.0
    }
   ],
-  "coverage": 0.852,
+  "coverage": 0.855,
   "coverage_by_estimated_age": {
-   "2-6": 0.851,
-   "6-8": 0.851,
-   "8-10": 0.851,
-   "10-12": 0.852,
-   "12-14": 0.853,
-   "14-18": 0.884
+   "2-6": 0.85,
+   "6-8": 0.862,
+   "8-10": 0.85,
+   "10-12": 0.853,
+   "12-14": 0.851,
+   "14-18": 0.895
   },
-  "coverage_when_site_age_ge13": 0.608,
-  "coverage_when_site_age_le12": 0.888,
-  "estimate_when_site_age_ge13_mean": 12.39,
-  "overestimate_mean": 1.19,
-  "overestimate_ge2": 0.435,
+  "coverage_when_site_age_ge13": 0.613,
+  "coverage_when_site_age_le12": 0.891,
+  "estimate_when_site_age_ge13_mean": 12.38,
+  "overestimate_mean": 1.21,
+  "overestimate_ge2": 0.431,
   "single_margin_equivalent": 0.75
  },
  "cv_noisy_deconseille": {
-  "n": 3244,
-  "mae": 1.462,
-  "rmse": 1.924,
-  "within1": 0.61,
-  "within2": 0.828,
-  "under2": 0.206,
-  "bias": -0.109
+  "n": 3245,
+  "mae": 1.459,
+  "rmse": 1.903,
+  "within1": 0.614,
+  "within2": 0.831,
+  "under2": 0.209,
+  "bias": -0.105
  },
- "parity_max_abs_diff_years": 0.005,
+ "parity_max_abs_diff_years": 0.0049,
  "examples": [
   {
    "titre": "Allez raconte !",
@@ -146,24 +146,24 @@
    "prudent": 8
   },
   {
-   "titre": "Il est ressuscité",
-   "annee": 1988,
-   "site": 8,
-   "estime": 8,
-   "prudent": 9
-  },
-  {
-   "titre": "Ratatouille",
+   "titre": "Il était une fois",
    "annee": 2007,
-   "site": 6,
+   "site": 7,
    "estime": 7,
    "prudent": 8
   },
   {
-   "titre": "Les Castors allumés",
-   "annee": 1997,
-   "site": 10,
-   "estime": 8,
+   "titre": "Ratchet et Clank",
+   "annee": 2016,
+   "site": 9,
+   "estime": 10,
+   "prudent": 12
+  },
+  {
+   "titre": "Les Chaventuriers de Noël",
+   "annee": 2014,
+   "site": 6,
+   "estime": 7,
    "prudent": 9
   },
   {
@@ -181,9 +181,9 @@
    "prudent": 7
   },
   {
-   "titre": "Le Roi lion",
-   "annee": 1994,
-   "site": 8,
+   "titre": "Le Roi lion 2 : L’Honneur de la tribu",
+   "annee": 1998,
+   "site": 7,
    "estime": 8,
    "prudent": 9
   },
@@ -205,15 +205,15 @@
    "titre": "Le Cygne et la Princesse 3 : Le Trésor enchanté",
    "annee": 1998,
    "site": 7,
-   "estime": 8,
-   "prudent": 10
+   "estime": 7,
+   "prudent": 9
   },
   {
-   "titre": "La Sirène",
-   "annee": 2023,
-   "site": 13,
-   "estime": 11,
-   "prudent": 12
+   "titre": "La Sorcière dans les airs",
+   "annee": 2012,
+   "site": 6,
+   "estime": 5,
+   "prudent": 7
   },
   {
    "titre": "Les Souris des Quatre Saisons",
@@ -226,15 +226,15 @@
    "titre": "Michel",
    "annee": 2012,
    "site": 8,
-   "estime": 8,
+   "estime": 7,
    "prudent": 9
   },
   {
-   "titre": "Rainbow Ruby",
-   "annee": 2016,
-   "site": 4,
-   "estime": 4,
-   "prudent": 5
+   "titre": "Raiponce",
+   "annee": 2010,
+   "site": 8,
+   "estime": 7,
+   "prudent": 8
   }
  ],
  "top_weights": [
@@ -296,7 +296,7 @@
   },
   {
    "variable": "th:Alcool",
-   "annees": 0.51
+   "annees": 0.5
   },
   {
    "variable": "th:Découvertes",
